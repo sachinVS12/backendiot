@@ -7,7 +7,7 @@ const mongoose = require("mongoose");
 // "mongodb+srv://samithrgowda:7zsJuGajQ7ONZicL@srdbcluster.b8lex.mongodb.net/SRDB2?retryWrites=true&w=majority&appName=SRDBCLUSTER"
 const connectDB = () => {
   mongoose
-    .connect("mongodb://localhost:27017/sarayu-test-project-ec2")
+    .connect("mongodb://54.242.240.33:27017/sarayu-test-project-ec2")
     .then(() => {
       console.log("Database connection successfull!");
     })
